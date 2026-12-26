@@ -1,0 +1,56 @@
+{
+  "phase": "Phase 6",
+  "decision": "do_not_integrate",
+  "reason": "No held-out Indian thali or mixed-plate evaluation set was available and no candidate demonstrated measurable improvement over the single-item recognition baseline.",
+  "baseline": {
+    "module": "app/services/recognition.py",
+    "task": "single-image food classification",
+    "measured": "successful local CPU inference",
+    "limitations": [
+      "No independent Indian-food held-out benchmark",
+      "No multi-item region labels",
+      "No food-weight ground truth"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "mawiie/food-segmentation-mobilenet",
+      "source": "https://huggingface.co/mawiie/food-segmentation-mobilenet",
+      "license": "MIT",
+      "architecture": "DeepLabV3+ with MobileNetV2",
+      "training_dataset": "FoodSeg103",
+      "storage_bytes": 35985231,
+      "reported_metrics": "card declares IoU but provides no verifiable held-out value",
+      "india_thali_evaluation": "not available",
+      "decision": "reject for integration"
+    },
+    {
+      "name": "arunapb/yolo11l-food-segmentation",
+      "source": "https://huggingface.co/arunapb/yolo11l-food-segmentation",
+      "license": "Apache-2.0",
+      "architecture": "YOLO11 large instance segmentation",
+      "training_dataset": "FoodSeg103",
+      "storage_bytes": 8439758444,
+      "india_thali_evaluation": "not available",
+      "decision": "reject for integration because it does not demonstrate an improvement on the target task"
+    },
+    {
+      "name": "facebook/sam2-hiera-tiny",
+      "source": "https://huggingface.co/facebook/sam2-hiera-tiny",
+      "license": "Apache-2.0",
+      "architecture": "SAM 2 promptable mask generation",
+      "training_dataset": "not a food-specific training dataset",
+      "storage_bytes": 155841672,
+      "india_thali_evaluation": "not available",
+      "decision": "reject for MVP integration; prompts and food-name mapping would add unsupported complexity"
+    }
+  ],
+  "required_before_reconsideration": [
+    "A properly licensed Indian thali or mixed-plate dataset",
+    "Held-out ground-truth region masks",
+    "Baseline and segmentation-mask evaluation on the same images",
+    "IoU and item-level recognition metrics",
+    "Actual RAM/VRAM/latency measurements",
+    "Explicit approval for any additional model"
+  ]
+}

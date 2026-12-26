@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main class="app-shell">
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Local-first nutrition analysis</p>
+      <h1>NutriVision AI</h1>
+    </div>
+  </header>
+
+  <section class="layout" aria-label="Food analysis interface">
+    <form class="card image-card" id="analysis-form">
+      <h2>1. Add a food image</h2>
+      <p class="help-text">Choose a clear food photo. For a single dish, analyze directly. For a thali or multi-item plate, drag on the image to draw a box around each item before analyzing. The image does not determine portion weight.</p>
+
+      <div class="upload-area" id="upload-area">
+        <div class="box-stage" id="box-stage" hidden>
+          <img id="image-preview" alt="Selected food preview">
+          <canvas id="box-canvas" aria-label="Draw bounding boxes around food items"></canvas>
+        </div>
+        <div id="upload-placeholder">
+          <span class="upload-icon" aria-hidden="true">+</span>
+          <strong>Select an image</strong>
+          <span>PNG, JPEG, or WebP</span>
+        </div>
+      </div>
+
+      <div class="box-toolbar" id="box-toolbar" hidden>
+        <span class="box-count" id="box-count-label">0 boxes drawn (single-item mode)</span>
+        <div class="box-toolbar-actions">
+          <button class="button button-secondary button-sm" id="undo-box-button" type="button" disabled>Undo box</button>
+          <button class="button button-secondary button-sm" id="clear-boxes-button" type="button" disabled>Clear boxes</button>
+        </div>
+      </div>
+
+      <input
+        class="visually-hidden"
+        id="food-image"
+        name="food-image"
+        type="file"
+        accept="image/png,image/jpeg,image/webp"
+      >
+
+      <div class="button-row">
+        <label class="button button-primary" for="food-image">Upload image</label>
+        <button class="button button-secondary" id="camera-button" type="button">Use camera</button>
+        <button class="button button-primary" id="analyze-image-button" type="submit" disabled>Analyze image</button>
+      </div>
+
+      <div class="status" id="image-status" role="status" aria-live="polite" hidden></div>
+    </form>
+
+    <div class="card results-card">
+      <h2>2. Review the result</h2>
+
+      <div class="loading-state" id="loading-state" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Preparing analysis…</span>
+      </div>
+
+      <div class="empty-state" id="empty-state">
+        <h3>No analysis yet</h3>
+        <p>Select an image and choose Analyze image to see experimental model suggestions. Confirm or correct the food name before calculating nutrition.</p>
+      </div>
+
+      <div class="analysis-content" id="analysis-content" hidden>
+        <div class="field-group" id="recognition-suggestion-group" hidden>
+          <label for="recognition-suggestions">Model suggestions</label>
+          <div class="suggestion-chips" id="suggestion-chips" role="group" aria-label="Quick suggestion choices"></div>
+          <select id="recognition-suggestions" name="recognition-suggestions"></select>
+          <p class="help-text">Suggestions can be wrong. Selecting one does not confirm the food.</p>
+        </div>
+
+        <div class="thali-item-result" id="estimated-preview" hidden></div>
+
+        <div class="field-group">
+          <label for="food-name">Food name</label>
+          <input id="food-name" name="food-name" type="text" list="supported-foods-list" placeholder="Select or enter a food name" autocomplete="off">
+        </div>
+
+        <div class="field-group">
+          <label for="portion-grams">Portion size (grams)</label>
+          <div class="weight-input">
+            <button class="weight-stepper" id="grams-minus-btn" type="button" aria-label="Decrease portion by 25 grams">-25 g</button>
+            <input id="portion-grams" name="portion-grams" type="number" min="1" max="5000" step="1" inputmode="decimal" required>
+            <span>grams</span>
+            <button class="weight-stepper" id="grams-plus-btn" type="button" aria-label="Increase portion by 25 grams">+25 g</button>
+          </div>
+          <p class="help-text">Enter a measured or user-estimated weight. The app does not estimate weight from the image.</p>
+        </div>
+
+        <datalist id="supported-foods-list">
+          {% for name in supported_foods %}
+          <option value="{{ name }}"></option>
+          {% endfor %}
+        </datalist>
+
+        <label class="confirmation-check">
+          <input id="confirmation-check" type="checkbox">
+          <span>I confirm the food name and portion shown above.</span>
+        </label>
+
+        <button class="button button-primary calculate-button" id="prepare-image-button" type="button" disabled>Calculate nutrition</button>
+        <div class="thali-item-result" id="confirmed-result" hidden></div>
+      </div>
+
+      <div class="thali-content" id="thali-content" hidden>
+        <p class="help-text">Review each boxed item below, confirm or edit its food name and weight in grams, then calculate per-item values and the thali total.</p>
+        <div class="thali-items" id="thali-items"></div>
+        <button class="button button-primary calculate-button" id="calculate-thali-button" type="button" disabled>Calculate thali nutrition</button>
+        <div class="thali-totals" id="thali-totals" hidden></div>
+      </div>
+    </div>
+  </section>
+</main>
+{% endblock %}
+

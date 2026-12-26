@@ -1,0 +1,538 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f6f8f7;
+  color: #1f2924;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 40px auto;
+}
+
+.app-header {
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: #3d7657;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(320px, 1.1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(31, 41, 36, 0.08);
+}
+
+.card h2 {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+}
+
+.help-text,
+.empty-state p {
+  color: #667169;
+  line-height: 1.55;
+}
+
+.upload-area {
+  display: grid;
+  min-height: 280px;
+  margin: 16px 0;
+  place-items: center;
+  overflow: hidden;
+  border: 2px dashed #bec8c1;
+  border-radius: 10px;
+  background: #f8faf8;
+  cursor: pointer;
+}
+
+.upload-area:focus-within,
+.upload-area.is-dragover {
+  border-color: #3d7657;
+  outline: 3px solid rgba(61, 118, 87, 0.16);
+}
+
+#upload-placeholder {
+  display: grid;
+  gap: 6px;
+  place-items: center;
+  color: #667169;
+  text-align: center;
+}
+
+.upload-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f1e9;
+  color: #285d42;
+  font-size: 1.6rem;
+}
+
+.box-stage {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  line-height: 0;
+}
+
+#image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+#box-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.box-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.box-count {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #285d42;
+}
+
+.box-toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.button-sm {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+.thali-content {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.thali-items {
+  display: grid;
+  gap: 14px;
+}
+
+.thali-item-card {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #d5dfd9;
+  border-left: 5px solid #285d42;
+  border-radius: 10px;
+  background: #f9fbfa;
+}
+
+.thali-item-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.thali-item-badge {
+  font-weight: 700;
+  color: #1f2924;
+}
+
+.thali-item-meta {
+  font-size: 0.85rem;
+  color: #667169;
+}
+
+.thali-item-result {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #eef5f0;
+  color: #1f2924;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.thali-item-result.is-unavailable {
+  background: #fdeaea;
+  color: #8a3030;
+}
+
+.thali-totals {
+  padding: 16px;
+  border: 1px solid #b8d3c3;
+  border-radius: 10px;
+  background: #e5f1e9;
+  color: #1f2924;
+  line-height: 1.55;
+}
+
+.thali-totals h3 {
+  margin-bottom: 6px;
+  font-size: 1.08rem;
+}
+
+.nutrition-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.nutrition-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.badge-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.badge-pill.is-estimate {
+  background: #fff5df;
+  color: #71521a;
+  border: 1px solid #e6cf98;
+}
+
+.badge-pill.is-confirmed {
+  background: #d8eee0;
+  color: #1f4d35;
+  border: 1px solid #a9d4ba;
+}
+
+.macro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.macro-tile {
+  padding: 8px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #dbe5df;
+}
+
+.macro-value {
+  display: block;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #1f2924;
+}
+
+.macro-label {
+  display: block;
+  font-size: 0.78rem;
+  color: #667169;
+}
+
+.nutrition-meta {
+  font-size: 0.83rem;
+  color: #525d55;
+  line-height: 1.4;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.button:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+.button-primary:not(:disabled):hover {
+  background: #204c36;
+}
+
+.button-secondary:not(:disabled):hover {
+  background: #f3f7f4;
+  border-color: #8fa698;
+}
+
+.button-primary {
+  background: #285d42;
+  color: #ffffff;
+}
+
+.button-secondary {
+  background: #ffffff;
+  border-color: #bec8c1;
+  color: #285d42;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.status {
+  margin-top: 14px;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff5df;
+  color: #71521a;
+  line-height: 1.45;
+}
+
+.status.is-error {
+  background: #fdeaea;
+  color: #8a3030;
+}
+
+.empty-state {
+  margin-top: 16px;
+  border-radius: 8px;
+  padding: 24px;
+  background: #f4f7f5;
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  color: #667169;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #dbe5df;
+  border-top-color: #285d42;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.analysis-content {
+  display: grid;
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.field-group {
+  display: grid;
+  gap: 8px;
+}
+
+.field-group label {
+  font-weight: 700;
+}
+
+.field-group input,
+.field-group select,
+.weight-input input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #bcc6c0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.field-group select {
+  background: #ffffff;
+}
+
+.weight-input {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  border: 1px solid #bcc6c0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.weight-input input {
+  border: 0;
+  min-width: 0;
+}
+
+.weight-input span {
+  padding: 0 10px;
+  color: #667169;
+}
+
+.weight-stepper {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  background: #f3f7f4;
+  color: #285d42;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.weight-stepper:hover {
+  background: #e1eee6;
+}
+
+.suggestion-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip-btn {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid #bcc6c0;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1f2924;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.chip-btn:hover {
+  background: #eef5f0;
+  border-color: #285d42;
+}
+
+.chip-btn.is-selected {
+  background: #e5f1e9;
+  border-color: #285d42;
+  color: #1f4d35;
+}
+
+.chip-btn.is-low-confidence {
+  border-style: dashed;
+}
+
+.thali-item-card {
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.thali-item-card.is-highlighted {
+  box-shadow: 0 0 0 2px #285d42;
+}
+
+.calculate-button {
+  justify-self: start;
+}
+
+.confirmation-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.45;
+}
+
+.confirmation-check input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #285d42;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 20px, 1120px);
+    margin: 20px auto;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .upload-area {
+    min-height: 220px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}

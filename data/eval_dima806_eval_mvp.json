@@ -1,0 +1,403 @@
+{
+  "total_items": 54,
+  "top1_correct": 3,
+  "top3_correct": 7,
+  "top1_accuracy": 0.0556,
+  "top3_accuracy": 0.1296,
+  "mean_top1_confidence": 0.0319,
+  "low_confidence_count": 54,
+  "mean_latency_seconds": 0.3894,
+  "per_dish": {
+    "butter naan": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0635,
+      "top_confusions": {
+        "naan": 3
+      }
+    },
+    "cabbage": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0168,
+      "top_confusions": {
+        "bandar laddu": 2,
+        "shrikhand": 1
+      }
+    },
+    "capsicum": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0186,
+      "top_confusions": {
+        "aloo shimla mirch": 3
+      }
+    },
+    "carrot": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0179,
+      "top_confusions": {
+        "lyangcha": 2,
+        "gajar ka halwa": 1
+      }
+    },
+    "cauliflower": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0179,
+      "top_confusions": {
+        "cham cham": 2,
+        "sheera": 1
+      }
+    },
+    "chapati": {
+      "count": 3,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 0.0452,
+      "top_confusions": {
+        "pootharekulu": 1,
+        "misi roti": 1
+      }
+    },
+    "chole bhature": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.04,
+      "top_confusions": {
+        "bhatura": 2,
+        "chana masala": 1
+      }
+    },
+    "cucumber": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0208,
+      "top_confusions": {
+        "lyangcha": 2,
+        "rasgulla": 1
+      }
+    },
+    "dal makhani": {
+      "count": 3,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 0.6667,
+      "mean_confidence": 0.0282,
+      "top_confusions": {
+        "chicken razala": 1,
+        "dal tadka": 1
+      }
+    },
+    "dhokla": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0386,
+      "top_confusions": {
+        "aloo methi": 1,
+        "ghevar": 1,
+        "sohan papdi": 1
+      }
+    },
+    "idli": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0565,
+      "top_confusions": {
+        "rasgulla": 3
+      }
+    },
+    "kadai paneer": {
+      "count": 3,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 0.6667,
+      "mean_confidence": 0.0349,
+      "top_confusions": {
+        "paneer butter masala": 1,
+        "butter chicken": 1
+      }
+    },
+    "masala dosa": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0275,
+      "top_confusions": {
+        "kalakand": 1,
+        "chapati": 1,
+        "daal baati churma": 1
+      }
+    },
+    "onion": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0257,
+      "top_confusions": {
+        "rasgulla": 3
+      }
+    },
+    "pav bhaji": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0325,
+      "top_confusions": {
+        "dal makhani": 2,
+        "kadai paneer": 1
+      }
+    },
+    "potato": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0314,
+      "top_confusions": {
+        "poornalu": 3
+      }
+    },
+    "samosa": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.038,
+      "top_confusions": {
+        "kajjikaya": 3
+      }
+    },
+    "tomato": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.0196,
+      "top_confusions": {
+        "gulab jamun": 3
+      }
+    }
+  },
+  "failing_dishes": [
+    {
+      "dish": "butter naan",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "naan": 3
+      }
+    },
+    {
+      "dish": "cabbage",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "bandar laddu": 2,
+        "shrikhand": 1
+      }
+    },
+    {
+      "dish": "capsicum",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "aloo shimla mirch": 3
+      }
+    },
+    {
+      "dish": "carrot",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "lyangcha": 2,
+        "gajar ka halwa": 1
+      }
+    },
+    {
+      "dish": "cauliflower",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "cham cham": 2,
+        "sheera": 1
+      }
+    },
+    {
+      "dish": "chole bhature",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "bhatura": 2,
+        "chana masala": 1
+      }
+    },
+    {
+      "dish": "cucumber",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "lyangcha": 2,
+        "rasgulla": 1
+      }
+    },
+    {
+      "dish": "dhokla",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "aloo methi": 1,
+        "ghevar": 1,
+        "sohan papdi": 1
+      }
+    },
+    {
+      "dish": "idli",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "rasgulla": 3
+      }
+    },
+    {
+      "dish": "masala dosa",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "kalakand": 1,
+        "chapati": 1,
+        "daal baati churma": 1
+      }
+    },
+    {
+      "dish": "onion",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "rasgulla": 3
+      }
+    },
+    {
+      "dish": "pav bhaji",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "dal makhani": 2,
+        "kadai paneer": 1
+      }
+    },
+    {
+      "dish": "potato",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "poornalu": 3
+      }
+    },
+    {
+      "dish": "samosa",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "kajjikaya": 3
+      }
+    },
+    {
+      "dish": "tomato",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "gulab jamun": 3
+      }
+    },
+    {
+      "dish": "dal makhani",
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 0.6667,
+      "count": 3,
+      "top_confusions": {
+        "chicken razala": 1,
+        "dal tadka": 1
+      }
+    },
+    {
+      "dish": "kadai paneer",
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 0.6667,
+      "count": 3,
+      "top_confusions": {
+        "paneer butter masala": 1,
+        "butter chicken": 1
+      }
+    },
+    {
+      "dish": "chapati",
+      "top1_accuracy": 0.3333,
+      "top3_accuracy": 1.0,
+      "count": 3,
+      "top_confusions": {
+        "pootharekulu": 1,
+        "misi roti": 1
+      }
+    }
+  ],
+  "model_id": "dima806/indian_food_image_detection",
+  "manifest_path": "D:\\NutriVision_Data\\datasets\\eval_mvp\\manifest.json",
+  "local_files_only": true
+}

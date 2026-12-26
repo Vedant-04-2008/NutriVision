@@ -1,0 +1,1083 @@
+{
+  "version": "starter-2",
+  "source": {
+    "name": "USDA FoodData Central Foundation Foods",
+    "url": "https://fdc.nal.usda.gov/",
+    "license": "CC0 1.0 Universal",
+    "release": "2026-10-29 Foundation Foods",
+    "note": "Default source for entries without entry-specific source metadata."
+  },
+  "model_label_mappings": {
+    "DrishtiSharma/finetuned-SwinT-Indian-Food-Classification-v3": {
+      "burger": "hamburger_usda",
+      "butter_naan": "naan_indb",
+      "chai": "chai_indb",
+      "chapati": "chapati_commercial_prepared",
+      "chole_bhature": null,
+      "dal_makhani": "dal_makhani_indb",
+      "dhokla": "dhokla_indb",
+      "fried_rice": "fried_rice_indb",
+      "idli": "idli_indb",
+      "jalebi": null,
+      "kaathi_rolls": null,
+      "kadai_paneer": "paneer_curry_indb",
+      "kulfi": "kulfi_indb",
+      "masala_dosa": "masala_dosa_indb",
+      "momos": null,
+      "paani_puri": null,
+      "pakode": "pakode_indb",
+      "pav_bhaji": "pav_bhaji_indb",
+      "pizza": "cheese_pizza_indb",
+      "samosa": "samosa_indb"
+    },
+    "google/siglip2-base-patch16-224": {
+      "chapati": "chapati_commercial_prepared",
+      "boiled rice": "boiled_rice_indb",
+      "mixed dal": "mixed_dal_indb",
+      "sambar": "sambar_indb",
+      "rasam": "rasam_indb",
+      "curd": "curd_plain_whole_milk_usda",
+      "raita": "cucumber_raita_indb",
+      "paneer curry": "paneer_curry_indb",
+      "chana": "chana_curry_indb",
+      "rajma": "rajma_curry_indb",
+      "aloo sabzi": "aloo_sabzi_indb",
+      "bhindi": "bhindi_sabzi_indb",
+      "mixed veg": "mixed_veg_indb",
+      "poha": "vegetable_poha_indb",
+      "idli": "idli_indb",
+      "plain dosa": "plain_dosa_indb",
+      "masala dosa": "masala_dosa_indb",
+      "papad": "papad_usda",
+      "mango pickle": "mango_pickle_indb",
+      "salad": "tossed_salad_indb",
+      "gulab jamun": "gulab_jamun_indb",
+      "butter naan": "naan_indb",
+      "chai": "chai_indb",
+      "dal makhani": "dal_makhani_indb",
+      "dhokla": "dhokla_indb",
+      "fried rice": "fried_rice_indb",
+      "kulfi": "kulfi_indb",
+      "pakode": "pakode_indb",
+      "pav bhaji": "pav_bhaji_indb",
+      "samosa": "samosa_indb",
+      "pizza": "cheese_pizza_indb",
+      "burger": "hamburger_usda",
+      "potato": "potato_russet_raw",
+      "tomato": null,
+      "onion": null,
+      "carrot": null,
+      "cabbage": null,
+      "cauliflower": null,
+      "cucumber": null,
+      "capsicum": null
+    }
+  },
+  "foods": [
+    {
+      "id": "potato_russet_raw",
+      "name": "Potato, russet, without skin, raw",
+      "state": "raw",
+      "aliases": [
+        "potato",
+        "russet potato",
+        "raw potato"
+      ],
+      "fdc_id": "2346401",
+      "source_entry": "Potatoes, russet, without skin, raw",
+      "nutrients_per_100g": {
+        "calories_kcal": 80.9523625,
+        "protein_g": 2.27375,
+        "carbohydrates_g": 17.77125,
+        "fat_g": 0.36,
+        "fibre_g": 14.93
+      },
+      "method": "USDA Foundation Foods analytical composition (dietary fibre includes resistant starch via AOAC 2011.25/2009.01 in raw potato; do not use for cooked potato dishes)",
+      "fibre_includes_resistant_starch": true
+    },
+    {
+      "id": "chapati_commercial_prepared",
+      "name": "Chapati or roti, commercially prepared",
+      "state": "prepared",
+      "aliases": [
+        "chapati",
+        "chapatti",
+        "roti",
+        "plain chapati",
+        "plain roti"
+      ],
+      "fdc_id": "171844",
+      "source_entry": "Chapati or roti, commercially prepared",
+      "data_version": "SR Legacy (FDC published 2019-04-01)",
+      "source": {
+        "name": "USDA FoodData Central SR Legacy",
+        "url": "https://fdc.nal.usda.gov/",
+        "license": "CC0 1.0 Universal",
+        "release": "SR Legacy final release"
+      },
+      "nutrients_per_100g": {
+        "calories_kcal": 297,
+        "protein_g": 11.25,
+        "carbohydrates_g": 46.36,
+        "fat_g": 7.45,
+        "fibre_g": 4.9
+      },
+      "method": "USDA SR Legacy analytical composition (commercially prepared chapati/roti)",
+      "fibre_includes_resistant_starch": false,
+      "default_serving_unit": "1 piece (USDA)",
+      "default_serving_grams": 68.0
+    },
+    {
+      "id": "boiled_rice_indb",
+      "name": "Boiled rice (Uble chawal)",
+      "state": "cooked",
+      "aliases": [
+        "rice",
+        "boiled rice",
+        "steamed rice",
+        "plain rice",
+        "white rice",
+        "chawal",
+        "uble chawal"
+      ],
+      "indb_code": "ASC113",
+      "source_entry": "Boiled rice (Uble chawal)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC113, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 117.1897,
+        "protein_g": 2.6033,
+        "carbohydrates_g": 25.72,
+        "fat_g": 0.1833,
+        "fibre_g": 1.2467
+      },
+      "default_serving_unit": "1 plate (INDB)",
+      "default_serving_grams": 300.0
+    },
+    {
+      "id": "mixed_dal_indb",
+      "name": "Mixed dal (cooked)",
+      "state": "cooked",
+      "aliases": [
+        "dal",
+        "daal",
+        "mixed dal",
+        "yellow dal",
+        "plain dal"
+      ],
+      "indb_code": "ASC155",
+      "source_entry": "Mixed dal",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC155, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 61.9282,
+        "protein_g": 2.5056,
+        "carbohydrates_g": 5.7929,
+        "fat_g": 3.1036,
+        "fibre_g": 1.6163
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 297.8
+    },
+    {
+      "id": "sambar_indb",
+      "name": "Sambar",
+      "state": "cooked",
+      "aliases": [
+        "sambhar"
+      ],
+      "indb_code": "ASC167",
+      "source_entry": "Sambar",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC167, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 96.9185,
+        "protein_g": 3.3501,
+        "carbohydrates_g": 10.5677,
+        "fat_g": 4.3827,
+        "fibre_g": 3.5216
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 257.2
+    },
+    {
+      "id": "rasam_indb",
+      "name": "Rasam (tamarind rasam)",
+      "state": "cooked",
+      "aliases": [
+        "rasam",
+        "tamarind rasam",
+        "puli rasam"
+      ],
+      "indb_code": "BFP176",
+      "source_entry": "Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP176, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 26.7405,
+        "protein_g": 1.1316,
+        "carbohydrates_g": 3.3698,
+        "fat_g": 0.8818,
+        "fibre_g": 1.5956
+      }
+    },
+    {
+      "id": "curd_plain_whole_milk_usda",
+      "name": "Curd / plain whole-milk yogurt",
+      "state": "prepared",
+      "aliases": [
+        "curd",
+        "dahi",
+        "plain curd",
+        "plain yogurt",
+        "yogurt"
+      ],
+      "fdc_id": "171284",
+      "source_entry": "Yogurt, plain, whole milk",
+      "data_version": "SR Legacy (FDC published 2019-04-01)",
+      "source": {
+        "name": "USDA FoodData Central SR Legacy",
+        "url": "https://fdc.nal.usda.gov/",
+        "license": "CC0 1.0 Universal",
+        "release": "SR Legacy final release"
+      },
+      "method": "USDA SR Legacy analytical composition (FDC 171284)",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 61.0,
+        "protein_g": 3.47,
+        "carbohydrates_g": 4.66,
+        "fat_g": 3.25,
+        "fibre_g": 0.0
+      },
+      "default_serving_unit": "1 container 6 oz (USDA)",
+      "default_serving_grams": 170.0
+    },
+    {
+      "id": "cucumber_raita_indb",
+      "name": "Cucumber raita (Kheere ka raita)",
+      "state": "prepared",
+      "aliases": [
+        "raita",
+        "cucumber raita",
+        "kheere ka raita"
+      ],
+      "indb_code": "ASC273",
+      "source_entry": "Cucumber raita (Kheere ka raita)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC273, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 59.1254,
+        "protein_g": 4.0368,
+        "carbohydrates_g": 6.3499,
+        "fat_g": 2.076,
+        "fibre_g": 0.8597
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 152.7
+    },
+    {
+      "id": "paneer_curry_indb",
+      "name": "Paneer curry",
+      "state": "cooked",
+      "aliases": [
+        "paneer",
+        "paneer masala"
+      ],
+      "indb_code": "ASC195",
+      "source_entry": "Paneer curry",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC195, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 176.5168,
+        "protein_g": 7.8011,
+        "carbohydrates_g": 8.3981,
+        "fat_g": 12.3849,
+        "fibre_g": 1.3991
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 202.3
+    },
+    {
+      "id": "chana_curry_indb",
+      "name": "Chickpeas curry (Safed channa curry)",
+      "state": "cooked",
+      "aliases": [
+        "chana",
+        "channa",
+        "chana masala",
+        "chole",
+        "chickpeas curry"
+      ],
+      "indb_code": "ASC162",
+      "source_entry": "Chickpeas curry (Safed channa curry)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC162, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 163.432,
+        "protein_g": 6.099,
+        "carbohydrates_g": 19.9784,
+        "fat_g": 6.8428,
+        "fibre_g": 4.7322
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 119.9
+    },
+    {
+      "id": "rajma_curry_indb",
+      "name": "Kidney bean curry (Rajmah curry)",
+      "state": "cooked",
+      "aliases": [
+        "rajma",
+        "rajmah",
+        "rajma curry",
+        "kidney bean curry"
+      ],
+      "indb_code": "ASC165",
+      "source_entry": "Kidney bean curry (Rajmah curry)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC165, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 143.7259,
+        "protein_g": 5.9514,
+        "carbohydrates_g": 16.3785,
+        "fat_g": 5.7746,
+        "fibre_g": 5.8255
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 119.9
+    },
+    {
+      "id": "aloo_sabzi_indb",
+      "name": "Potato curry (Aloo ki sabzi)",
+      "state": "cooked",
+      "aliases": [
+        "aloo sabzi",
+        "aloo ki sabzi",
+        "aloo sabji",
+        "potato curry",
+        "aloo"
+      ],
+      "indb_code": "BFP239",
+      "source_entry": "Potato curry (Aloo ki sabzi)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP239, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 89.555,
+        "protein_g": 1.5178,
+        "carbohydrates_g": 10.4199,
+        "fat_g": 4.4687,
+        "fibre_g": 2.4221
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 201.6
+    },
+    {
+      "id": "bhindi_sabzi_indb",
+      "name": "Bhindi sabzi (Okra fry)",
+      "state": "cooked",
+      "aliases": [
+        "bhindi",
+        "bhindi sabzi",
+        "bhindi masala",
+        "okra fry"
+      ],
+      "indb_code": "BFP269",
+      "source_entry": "Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP269, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 110.8085,
+        "protein_g": 1.8304,
+        "carbohydrates_g": 4.5032,
+        "fat_g": 9.2735,
+        "fibre_g": 3.5692
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 166.3
+    },
+    {
+      "id": "mixed_veg_indb",
+      "name": "Mixed vegetable sabzi (Vegetable jalfrezi)",
+      "state": "cooked",
+      "aliases": [
+        "mixed veg",
+        "mix veg",
+        "mixed vegetable",
+        "vegetable jalfrezi"
+      ],
+      "indb_code": "BFP277",
+      "source_entry": "Vegetable jalfrezi",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP277, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 68.4778,
+        "protein_g": 1.4048,
+        "carbohydrates_g": 5.4259,
+        "fat_g": 4.3752,
+        "fibre_g": 2.9697
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 100.6
+    },
+    {
+      "id": "vegetable_poha_indb",
+      "name": "Vegetable poha",
+      "state": "cooked",
+      "aliases": [
+        "poha",
+        "kanda poha"
+      ],
+      "indb_code": "BFP045",
+      "source_entry": "Vegetable poha",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP045, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 180.5159,
+        "protein_g": 4.8883,
+        "carbohydrates_g": 21.5206,
+        "fat_g": 8.069,
+        "fibre_g": 3.7645
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 97.8
+    },
+    {
+      "id": "idli_indb",
+      "name": "Idli (steamed)",
+      "state": "cooked",
+      "aliases": [
+        "idli",
+        "steamed idli"
+      ],
+      "indb_code": "ASC144",
+      "source_entry": "Idli",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC144, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 137.5353,
+        "protein_g": 4.6374,
+        "carbohydrates_g": 28.1776,
+        "fat_g": 0.3332,
+        "fibre_g": 2.3092
+      }
+    },
+    {
+      "id": "plain_dosa_indb",
+      "name": "Plain dosa",
+      "state": "cooked",
+      "aliases": [
+        "dosa"
+      ],
+      "indb_code": "BFP148",
+      "source_entry": "Plain dosa",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP148, bfp_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 380.9058,
+        "protein_g": 10.3364,
+        "carbohydrates_g": 64.0788,
+        "fat_g": 8.4309,
+        "fibre_g": 5.2296
+      }
+    },
+    {
+      "id": "masala_dosa_indb",
+      "name": "Masala dosa",
+      "state": "cooked",
+      "aliases": [],
+      "indb_code": "ASC146",
+      "source_entry": "Masala dosa",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC146, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 164.5847,
+        "protein_g": 3.2877,
+        "carbohydrates_g": 19.5666,
+        "fat_g": 7.8404,
+        "fibre_g": 2.5227
+      },
+      "default_serving_unit": "1 dosa (INDB)",
+      "default_serving_grams": 209.7
+    },
+    {
+      "id": "papad_usda",
+      "name": "Papad",
+      "state": "prepared",
+      "aliases": [
+        "papadam",
+        "pappad"
+      ],
+      "fdc_id": "168106",
+      "source_entry": "Papad",
+      "data_version": "SR Legacy (FDC published 2019-04-01)",
+      "source": {
+        "name": "USDA FoodData Central SR Legacy",
+        "url": "https://fdc.nal.usda.gov/",
+        "license": "CC0 1.0 Universal",
+        "release": "SR Legacy final release"
+      },
+      "method": "USDA SR Legacy analytical composition (FDC 168106)",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 371.0,
+        "protein_g": 25.6,
+        "carbohydrates_g": 59.9,
+        "fat_g": 3.25,
+        "fibre_g": 18.6
+      }
+    },
+    {
+      "id": "mango_pickle_indb",
+      "name": "Mango pickle (Aam ka achaar)",
+      "state": "prepared",
+      "aliases": [
+        "pickle",
+        "mango pickle",
+        "achaar",
+        "achar"
+      ],
+      "indb_code": "ASC507",
+      "source_entry": "Mango pickle (Aam ka achaar)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC507, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 192.1192,
+        "protein_g": 1.5959,
+        "carbohydrates_g": 8.1149,
+        "fat_g": 17.8881,
+        "fibre_g": 3.6766
+      }
+    },
+    {
+      "id": "tossed_salad_indb",
+      "name": "Tossed vegetable salad",
+      "state": "prepared",
+      "aliases": [
+        "salad",
+        "tossed salad",
+        "vegetable salad"
+      ],
+      "indb_code": "ASC260",
+      "source_entry": "Tossed salad",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC260, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 62.9588,
+        "protein_g": 1.0245,
+        "carbohydrates_g": 4.9514,
+        "fat_g": 4.2185,
+        "fibre_g": 2.1482
+      }
+    },
+    {
+      "id": "gulab_jamun_indb",
+      "name": "Gulab jamun (with milk powder)",
+      "state": "cooked",
+      "aliases": [
+        "gulab jamun"
+      ],
+      "indb_code": "BFP386",
+      "source_entry": "Gulab jamun with milk powder",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP386, bfp_manual) recipe summation from raw ingredients; includes recipe frying oil in INDB raw-ingredient sum and may overestimate fat/calories",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 471.1537,
+        "protein_g": 0.8526,
+        "carbohydrates_g": 28.2423,
+        "fat_g": 40.1512,
+        "fibre_g": 0.0457
+      }
+    },
+    {
+      "id": "potato_boiled_without_skin_usda",
+      "name": "Potato, boiled, without skin",
+      "state": "cooked",
+      "aliases": [
+        "boiled potato",
+        "cooked potato",
+        "boiled aloo"
+      ],
+      "fdc_id": "170440",
+      "source_entry": "Potatoes, boiled, cooked without skin, flesh, without salt",
+      "data_version": "SR Legacy (FDC published 2019-04-01)",
+      "source": {
+        "name": "USDA FoodData Central SR Legacy",
+        "url": "https://fdc.nal.usda.gov/",
+        "license": "CC0 1.0 Universal",
+        "release": "SR Legacy final release"
+      },
+      "method": "USDA SR Legacy analytical composition (FDC 170440)",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 86.0,
+        "protein_g": 1.71,
+        "carbohydrates_g": 20.0,
+        "fat_g": 0.1,
+        "fibre_g": 1.8
+      },
+      "default_serving_unit": "1 medium (USDA)",
+      "default_serving_grams": 167.0
+    },
+    {
+      "id": "hamburger_usda",
+      "name": "Hamburger, single patty with condiments",
+      "state": "prepared",
+      "aliases": [
+        "burger",
+        "hamburger"
+      ],
+      "fdc_id": "170694",
+      "source_entry": "Fast foods, hamburger; single, regular patty; with condiments",
+      "data_version": "SR Legacy (FDC published 2019-04-01)",
+      "source": {
+        "name": "USDA FoodData Central SR Legacy",
+        "url": "https://fdc.nal.usda.gov/",
+        "license": "CC0 1.0 Universal",
+        "release": "SR Legacy final release"
+      },
+      "method": "USDA SR Legacy analytical composition (FDC 170694)",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 263.0,
+        "protein_g": 13.3,
+        "carbohydrates_g": 29.6,
+        "fat_g": 10.2,
+        "fibre_g": 1.8
+      },
+      "default_serving_unit": "1 sandwich (USDA)",
+      "default_serving_grams": 97.0
+    },
+    {
+      "id": "naan_indb",
+      "name": "Naan (with butter and ghee)",
+      "state": "cooked",
+      "aliases": [
+        "naan",
+        "butter naan",
+        "plain naan"
+      ],
+      "indb_code": "ASC142",
+      "source_entry": "Naan",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC142, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 286.4496,
+        "protein_g": 8.0521,
+        "carbohydrates_g": 51.7542,
+        "fat_g": 4.9878,
+        "fibre_g": 1.9092
+      },
+      "default_serving_unit": "1 naan (INDB)",
+      "default_serving_grams": 53.2
+    },
+    {
+      "id": "chai_indb",
+      "name": "Hot tea (Garam Chai)",
+      "state": "cooked",
+      "aliases": [
+        "chai",
+        "masala chai",
+        "hot tea",
+        "garam chai"
+      ],
+      "indb_code": "ASC001",
+      "source_entry": "Hot tea (Garam Chai)",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC001, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 16.1443,
+        "protein_g": 0.3879,
+        "carbohydrates_g": 2.5819,
+        "fat_g": 0.5321,
+        "fibre_g": 0.0
+      },
+      "default_serving_unit": "1 tea cup (INDB)",
+      "default_serving_grams": 210.5
+    },
+    {
+      "id": "dal_makhani_indb",
+      "name": "Dal makhani",
+      "state": "cooked",
+      "aliases": [
+        "daal makhani"
+      ],
+      "indb_code": "OSR139",
+      "source_entry": "Dal makhani",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB OSR139, open_source_recipes) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 74.0402,
+        "protein_g": 3.3152,
+        "carbohydrates_g": 7.9595,
+        "fat_g": 3.0633,
+        "fibre_g": 2.2711
+      },
+      "default_serving_unit": "1 bowl (INDB)",
+      "default_serving_grams": 353.4
+    },
+    {
+      "id": "dhokla_indb",
+      "name": "Dhokla",
+      "state": "cooked",
+      "aliases": [
+        "khaman dhokla"
+      ],
+      "indb_code": "ASC474",
+      "source_entry": "Dhokla",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC474, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 216.4855,
+        "protein_g": 13.4477,
+        "carbohydrates_g": 30.6843,
+        "fat_g": 5.2833,
+        "fibre_g": 4.9465
+      },
+      "default_serving_unit": "1 piece (INDB)",
+      "default_serving_grams": 40.0
+    },
+    {
+      "id": "fried_rice_indb",
+      "name": "Fried rice (Chinese fried rice)",
+      "state": "cooked",
+      "aliases": [
+        "fried rice"
+      ],
+      "indb_code": "ASC129",
+      "source_entry": "Chinese fried rice",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC129, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 120.5841,
+        "protein_g": 4.0518,
+        "carbohydrates_g": 13.4017,
+        "fat_g": 5.4346,
+        "fibre_g": 2.3129
+      },
+      "default_serving_unit": "1 plate (INDB)",
+      "default_serving_grams": 351.3
+    },
+    {
+      "id": "kulfi_indb",
+      "name": "Kulfi",
+      "state": "prepared",
+      "aliases": [],
+      "indb_code": "ASC321",
+      "source_entry": "Kulfi",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC321, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 98.4265,
+        "protein_g": 3.2086,
+        "carbohydrates_g": 11.3027,
+        "fat_g": 4.6964,
+        "fibre_g": 0.1231
+      }
+    },
+    {
+      "id": "pakode_indb",
+      "name": "Mixed vegetable pakora/pakoda",
+      "state": "cooked",
+      "aliases": [
+        "pakode",
+        "pakoda",
+        "pakora"
+      ],
+      "indb_code": "ASC354",
+      "source_entry": "Mixed vegetable pakora/pakoda",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC354, asc_manual) recipe summation from raw ingredients; includes recipe frying oil in INDB raw-ingredient sum and may overestimate fat/calories",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 673.8099,
+        "protein_g": 1.9385,
+        "carbohydrates_g": 5.1234,
+        "fat_g": 71.8566,
+        "fibre_g": 1.1266
+      }
+    },
+    {
+      "id": "pav_bhaji_indb",
+      "name": "Pav bhaji",
+      "state": "cooked",
+      "aliases": [],
+      "indb_code": "OSR112",
+      "source_entry": "Pav bhaji",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB OSR112, open_source_recipes) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 96.5255,
+        "protein_g": 2.6604,
+        "carbohydrates_g": 11.993,
+        "fat_g": 4.3176,
+        "fibre_g": 1.9796
+      }
+    },
+    {
+      "id": "cheese_pizza_indb",
+      "name": "Cheese pizza",
+      "state": "cooked",
+      "aliases": [
+        "pizza"
+      ],
+      "indb_code": "ASC376",
+      "source_entry": "Cheese pizza",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB ASC376, asc_manual) recipe summation from raw ingredients",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 249.4974,
+        "protein_g": 5.7912,
+        "carbohydrates_g": 30.625,
+        "fat_g": 12.4348,
+        "fibre_g": 1.9456
+      },
+      "default_serving_unit": "1 piece (INDB)",
+      "default_serving_grams": 131.1
+    },
+    {
+      "id": "samosa_indb",
+      "name": "Vegetable samosa",
+      "state": "cooked",
+      "aliases": [
+        "samosa"
+      ],
+      "indb_code": "BFP431",
+      "source_entry": "Vegetable samosa",
+      "data_version": "INDB 2024 (PMC11277795)",
+      "source": {
+        "name": "Indian Nutrient Databank (INDB)",
+        "url": "https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+        "reference": "PMC11277795 (Current Developments in Nutrition, 2024)",
+        "license": "CC BY 4.0",
+        "release": "INDB 2024"
+      },
+      "method": "Indian Nutrient Databank (INDB BFP431, bfp_manual) recipe summation from raw ingredients; includes recipe frying oil in INDB raw-ingredient sum and may overestimate fat/calories",
+      "fibre_includes_resistant_starch": false,
+      "nutrients_per_100g": {
+        "calories_kcal": 443.1075,
+        "protein_g": 2.207,
+        "carbohydrates_g": 13.2202,
+        "fat_g": 42.2231,
+        "fibre_g": 1.5228
+      },
+      "default_serving_unit": "1 samosa (INDB)",
+      "default_serving_grams": 100.9
+    }
+  ]
+}

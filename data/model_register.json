@@ -1,0 +1,46 @@
+{
+  "resources": [
+    {
+      "name": "google/siglip2-base-patch16-224",
+      "type": "zero-shot vision-language classification model",
+      "source": "https://huggingface.co/google/siglip2-base-patch16-224",
+      "license": "Apache-2.0",
+      "license_status": "model card and config declare Apache-2.0",
+      "benchmarked_device": "CPU",
+      "cpu_build": true,
+      "cuda_available": false,
+      "eval_mvp_top1_accuracy": 0.963,
+      "eval_mvp_top3_accuracy": 0.9815,
+      "status": "active default recognition model; evaluated zero-shot over 40 supported food and ingredient labels",
+      "limitations": [
+        "Zero-shot predictions can still confuse visually similar curries or flatbreads; user confirmation remains required.",
+        "Current inference build is CPU-only."
+      ]
+    },
+    {
+      "name": "DrishtiSharma/finetuned-SwinT-Indian-Food-Classification-v3",
+      "type": "image classification model",
+      "source": "https://huggingface.co/DrishtiSharma/finetuned-SwinT-Indian-Food-Classification-v3",
+      "license": "Apache-2.0",
+      "license_status": "model card metadata declares Apache-2.0",
+      "training_dataset": "Indian-Food-Images",
+      "training_dataset_status": "usage and redistribution terms require separate verification",
+      "reported_metric": {
+        "accuracy": 0.9436769394261424,
+        "verified": false
+      },
+      "benchmarked_device": "CPU",
+      "cpu_build": true,
+      "cuda_available": false,
+      "benchmark_inference_seconds": 0.531,
+      "benchmark_loading_seconds": 39.416,
+      "status": "integrated in prototype; held-out validation pending",
+      "limitations": [
+        "Metrics are not independently held-out validated.",
+        "Training dataset license and coverage are not fully verified.",
+        "No thali or multi-item segmentation is included.",
+        "Current inference build is CPU-only."
+      ]
+    }
+  ]
+}

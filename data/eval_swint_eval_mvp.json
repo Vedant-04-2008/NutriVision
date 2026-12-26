@@ -1,0 +1,279 @@
+{
+  "total_items": 54,
+  "top1_correct": 30,
+  "top3_correct": 30,
+  "top1_accuracy": 0.5556,
+  "top3_accuracy": 0.5556,
+  "mean_top1_confidence": 0.8095,
+  "low_confidence_count": 3,
+  "mean_latency_seconds": 0.3945,
+  "per_dish": {
+    "butter naan": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 0.9975,
+      "top_confusions": {}
+    },
+    "cabbage": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.3452,
+      "top_confusions": {
+        "fried rice": 3
+      }
+    },
+    "capsicum": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.4794,
+      "top_confusions": {
+        "pizza": 3
+      }
+    },
+    "carrot": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.7036,
+      "top_confusions": {
+        "jalebi": 2,
+        "masala dosa": 1
+      }
+    },
+    "cauliflower": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.6106,
+      "top_confusions": {
+        "idli": 2,
+        "chapati": 1
+      }
+    },
+    "chapati": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 0.9953,
+      "top_confusions": {}
+    },
+    "chole bhature": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "cucumber": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.6191,
+      "top_confusions": {
+        "kulfi": 2,
+        "pav bhaji": 1
+      }
+    },
+    "dal makhani": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 0.9998,
+      "top_confusions": {}
+    },
+    "dhokla": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "idli": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "kadai paneer": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 0.8576,
+      "top_confusions": {}
+    },
+    "masala dosa": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "onion": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.8558,
+      "top_confusions": {
+        "chai": 2,
+        "chole bhature": 1
+      }
+    },
+    "pav bhaji": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "potato": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.6502,
+      "top_confusions": {
+        "pakode": 2,
+        "idli": 1
+      }
+    },
+    "samosa": {
+      "count": 3,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "top_confusions": {}
+    },
+    "tomato": {
+      "count": 3,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_confidence": 0.4563,
+      "top_confusions": {
+        "idli": 2,
+        "samosa": 1
+      }
+    }
+  },
+  "failing_dishes": [
+    {
+      "dish": "cabbage",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "fried rice": 3
+      }
+    },
+    {
+      "dish": "capsicum",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "pizza": 3
+      }
+    },
+    {
+      "dish": "carrot",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "jalebi": 2,
+        "masala dosa": 1
+      }
+    },
+    {
+      "dish": "cauliflower",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "idli": 2,
+        "chapati": 1
+      }
+    },
+    {
+      "dish": "cucumber",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "kulfi": 2,
+        "pav bhaji": 1
+      }
+    },
+    {
+      "dish": "onion",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "chai": 2,
+        "chole bhature": 1
+      }
+    },
+    {
+      "dish": "potato",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "pakode": 2,
+        "idli": 1
+      }
+    },
+    {
+      "dish": "tomato",
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "count": 3,
+      "top_confusions": {
+        "idli": 2,
+        "samosa": 1
+      }
+    }
+  ],
+  "model_id": "DrishtiSharma/finetuned-SwinT-Indian-Food-Classification-v3",
+  "manifest_path": "D:\\NutriVision_Data\\datasets\\eval_mvp\\manifest.json",
+  "local_files_only": true
+}

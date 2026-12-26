@@ -1,0 +1,12 @@
+.git/
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+instance/
+uploads/
+tmp/
+*.log
+MASTER_PROMPT.md
+docker-compose.yml

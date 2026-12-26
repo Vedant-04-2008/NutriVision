@@ -1,0 +1,18 @@
+services:
+  nutrivision:
+    build: .
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      PORT: "8000"
+      SECRET_KEY: "${SECRET_KEY:?Set SECRET_KEY in .env or shell before starting}"
+      RECOGNITION_MODEL_ID: "${RECOGNITION_MODEL_ID:-google/siglip2-base-patch16-224}"
+      RECOGNITION_CONFIDENCE_THRESHOLD: "${RECOGNITION_CONFIDENCE_THRESHOLD:-0.35}"
+      RECOGNITION_LOCAL_FILES_ONLY: "${RECOGNITION_LOCAL_FILES_ONLY:-0}"
+      HF_HOME: "/app/.cache/hf"
+    volumes:
+      - hf_cache:/app/.cache/hf
+    restart: unless-stopped
+
+volumes:
+  hf_cache:
