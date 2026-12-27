@@ -9,4 +9,5 @@ instance/
 uploads/
 tmp/
 *.log
+*.md
 
